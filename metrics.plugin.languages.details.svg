@@ -21,10 +21,10 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="294.0470981391547" height="8" fill="#083fa1"/>
-                    <rect mask="url(#languages-bar)" x="294.0470981391547" y="0" width="128.03613501947396" height="8" fill="#292929"/>
-                    <rect mask="url(#languages-bar)" x="422.0832331586287" y="0" width="36.49564841082848" height="8" fill="#cb171e"/>
-                    <rect mask="url(#languages-bar)" x="458.57888156945717" y="0" width="1.4211184305428668" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="294.1072008272114" height="8" fill="#083fa1"/>
+                    <rect mask="url(#languages-bar)" x="294.1072008272114" y="0" width="127.98487453559532" height="8" fill="#292929"/>
+                    <rect mask="url(#languages-bar)" x="422.0920753628067" y="0" width="36.4865157326472" height="8" fill="#cb171e"/>
+                    <rect mask="url(#languages-bar)" x="458.5785910954539" y="0" width="1.4214089045460558" height="8" fill="#89e051"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -37,7 +37,7 @@
                             </div>
                             <small>
                                 <div>106 kB</div>
-                                <div>63.92%</div>
+                                <div>63.94%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -48,7 +48,7 @@
                                 YAML
                             </div>
                             <small>
-                                <div>13.2 kB</div>
+                                <div>13.1 kB</div>
                                 <div>7.93%</div>
                             </small>
                         </div>
@@ -62,8 +62,8 @@
                                 JSON
                             </div>
                             <small>
-                                <div>46.3 kB</div>
-                                <div>27.83%</div>
+                                <div>46.2 kB</div>
+                                <div>27.82%</div>
                             </small>
                         </div>
                         <div class="field language details">
