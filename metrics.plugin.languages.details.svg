@@ -21,10 +21,10 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="294.05017791883057" height="8" fill="#083fa1"/>
-                    <rect mask="url(#languages-bar)" x="294.05017791883057" y="0" width="128.0367618772841" height="8" fill="#292929"/>
-                    <rect mask="url(#languages-bar)" x="422.0869397961147" y="0" width="36.49187343719946" height="8" fill="#cb171e"/>
-                    <rect mask="url(#languages-bar)" x="458.5788132333141" y="0" width="1.421186766685901" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="294.0827662490682" height="8" fill="#083fa1"/>
+                    <rect mask="url(#languages-bar)" x="294.0827662490682" y="0" width="127.99961526438551" height="8" fill="#292929"/>
+                    <rect mask="url(#languages-bar)" x="422.08238151345375" y="0" width="36.49626085074663" height="8" fill="#cb171e"/>
+                    <rect mask="url(#languages-bar)" x="458.57864236420033" y="0" width="1.421357635799649" height="8" fill="#89e051"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -37,7 +37,7 @@
                             </div>
                             <small>
                                 <div>106 kB</div>
-                                <div>63.92%</div>
+                                <div>63.93%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -62,7 +62,7 @@
                                 JSON
                             </div>
                             <small>
-                                <div>46.3 kB</div>
+                                <div>46.2 kB</div>
                                 <div>27.83%</div>
                             </small>
                         </div>
