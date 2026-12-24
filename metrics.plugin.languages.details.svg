@@ -21,10 +21,10 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="293.9304983117242" height="8" fill="#083fa1"/>
-                    <rect mask="url(#languages-bar)" x="293.9304983117242" y="0" width="128.1705338796698" height="8" fill="#292929"/>
-                    <rect mask="url(#languages-bar)" x="422.101032191394" y="0" width="36.47841290059" height="8" fill="#cb171e"/>
-                    <rect mask="url(#languages-bar)" x="458.579445091984" y="0" width="1.4205549080160056" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="293.95983559273145" height="8" fill="#083fa1"/>
+                    <rect mask="url(#languages-bar)" x="293.95983559273145" y="0" width="128.15186039803865" height="8" fill="#292929"/>
+                    <rect mask="url(#languages-bar)" x="422.1116959907701" y="0" width="36.46752716084992" height="8" fill="#cb171e"/>
+                    <rect mask="url(#languages-bar)" x="458.57922315162006" y="0" width="1.4207768483799634" height="8" fill="#89e051"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -48,7 +48,7 @@
                                 YAML
                             </div>
                             <small>
-                                <div>13.2 kB</div>
+                                <div>13.1 kB</div>
                                 <div>7.93%</div>
                             </small>
                         </div>
